@@ -1,0 +1,13 @@
+trip_verified
+aircraft
+type_of_traveller
+seat_type
+route
+seat_comfort
+cabin_staff_service
+food__beverages
+inflight_entertainment
+ground_service
+wifi__connectivity
+value_for_money
+airline_name
